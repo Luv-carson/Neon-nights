@@ -1,0 +1,112 @@
+.socials{
+    margin-top: 10px;
+}
+.socials a{
+    margin: 0 10px;
+    color: #0ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+.socials a:hover{
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff 0 0 20px #ff00ff;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.lineup{
+    padding: 40px;
+    text-align: center;
+}
+.lineup h2{
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+    margin-bottom: 30px;
+}
+.stage{
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 400px;
+    background: #111;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff00ff;
+    transition: 0.3s;
+}
+.stage:hover{
+    box-shadow: 0 0 25px #00ffff;
+}
+.stage h3{
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+.stage ul{
+    list-style: none;
+    padding: 0;
+}
+.stage li{
+    padding: 8px;
+    border-bottom: 1px solid #333;
+    border: 3px #ff00ff;
+    border-radius: 15px;
+}
+.organizers, .vendors{
+    padding: 60px 20px;
+    text-align: center;
+}
+.organizers h2, .vendors h2{
+    font-size: 2.5em;
+    color:#0ff;
+    text-shadow: 0 0 15px #0ff;
+    margin-bottom: 40px;
+}
+.vendor-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+
+}
+.organisation{
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 500px;
+    background: #111;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff00ff;
+    transition: 0.3s;
+}
+.organisation:hover{
+    box-shadow: 0 0 25px #ff00ff;
+    transform: scale(1.03);
+}
+.organisation h3{
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+.vendor-card{
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 400px;
+    background: linear-gradient(145deg, #111, #1a1a1a);
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ff00ff;
+    transition: 0.3s;
+}
+.vendor-card:hover{
+    box-shadow: 0 0 25px #00ffff, 0 0 50px #ff00ff;
+    transform: translateY(-10px);
+}
+.vendor-card h3{
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+.vendor-card p{
+    color: #ffffff;
+}
+.stage li{
+    color: #ffffff;
+    text-shadow: 0 0 8px #00ffff;
+}
