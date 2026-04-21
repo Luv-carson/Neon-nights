@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Lights Stellenbosch-Participants page</title>
+    <link rel="stylesheet" href="website_assignment.css">
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0a0a0a;
+            color: white;
+        }
+        nav{
+            text-align: center;
+            background: #111;
+            padding: 15px
+            
+        }
+        nav a{
+            color: #0ff;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover{
+            color: #ff00ff;
+        }
+        header{
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(90deg, #ff00ff, #00ffff);
+            color: black;
+        }
+        header h1{
+            font-size: 3em;
+            margin: 0;
+        }
+        .participants{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 40px;
+        }
+        .card{
+            background: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 0 20px #ff00ff;
+            transition: 0.3s;
+        }
+        .card:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #00ffff;
+        }
+        .card img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .card h2{
+            margin: 15px 0 5px;
+            color: #0ff;
+        }
+        .card p{
+            color: #ccc;
+            padding: 0 10px 20px;
+        }
+        footer{
+            text-align: center;
+            padding: 20px;
+            background: #111 ;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Event Details</a>
+        <a href="#">Participants</a>
+        <a href="#">Contact</a>
+    </nav>
+    <header>
+        <section>
+            <h2>Stage Lineup</h2>
+            <div class="stage">
+                <h3>Main Stage</h3>
+                <ul>
+                    <li>18:00 - Da Capo</li>
+                    <li>19:30 - Peggy Gou</li>
+                    <li>21:00 - Calvin Harris</li>
+                    <li>23:00 - Martin Garrix (Headliner)</li>
+                </ul>
+            </div>
+
+            <div class="stage">
+                <h3>Neon Stage</h3>
+                <ul>
+                    <li>18:30 - local DJs</li>
+                    <li>20:00 - Major Lazer</li>
+                    <li>22:00 - Black Coffee</li>
+                </ul>
+            </div>
+        </section>
+    </header>
+    <header>
+        <h1>Neon Lights Stellenbosch</h1>
+        <p>Meet the Artists & DJs Lighting up the night</p>
+    </header>
+    <section class="participants">
+        <div class="card">
+            <img src="/images/BC.jpg" alt="Black Coffee">
+            <h2>Black Coffe</h2>
+            <p>known for "home-brewed but future-focused" music, making tracks that mix live performances and soulful vocals, characterized by his refined and modest character..</p>
+        </div>
+        <div class="card">
+            <img src="/images/MG.jpg" alt="Martin Garrix">
+            <h2>Martin Garrix</h2>
+            <p>known for his melodic, high-energy sound and powerful live preformances.</p>
+        </div>
+        <div class="card">
+            <img src="/images/CH.jpg" alt="Calvin Harris">
+            <h2>Calvin Harris</h2>
+            <p>Chart-topping DJ blending pop and electronic music into dancefloor hits.</p>
+        </div>
+        <div class="card">
+            <img src="/images/PG.jpg" alt="Peggy Gou">
+            <h2>Peggy Gou</h2>
+            <p>Renowned for her show-stopping house and techno sets with her unique foreign sound.</p>
+        </div>
+        <div class="card">
+            <img src="/images/ML.jpg" alt="Major Lazer">
+            <h2>Major Lazer</h2>
+            <p>Electronic group mixing EDM, dancehall and vibrant party energy to make hits that get the crowd moving.</p>
+        </div>
+        <div class="card">
+            <img src="/images/DC.jpg" alt="Da Capo">
+            <h2>Da Capo</h2>
+            <p>A rising Afro-house DJ bringing soulful rhythms and powerful live performances that leave crowds wanting more.</p>
+        </div>
+    </section>
+
+    <section class="vendors">
+        <h2>Event Vendors</h2>
+        <div class="vendor-grid">
+
+          <div class="vendor-card">
+              <h3>GlowBites Street Food</h3>
+              <p>Serving gourmet burgers, loaded fries and late-night festival snacks to keep the energy going.</p>
+          </div>
+
+          <div class="vendor-card">
+              <h3>Neon Sip Bar</h3>
+            -  <p>A latenight party-themed cocktail bar offering neon themed drinks, cocktails and refreshing beverages.</p>
+          </div>
+
+          <div class="vendor-card">
+              <h3>Electric threads</h3>
+              <p>A pop up clothing store selling glow-in-the-dark festival wear and accessories</p>
+          </div>
+
+          <div class="vendor-card">
+              <h3>BeatFuel Coffe Co.</h3>
+              <p>Providing premium coffee and energy drinks for festival-goers who want to stay energized all night</p>
+          </div>
+        </div>
+    </section>
+    
+    <section class="organizers">
+        <h2>Event Organizers</h2>
+        <div class="vendor-grid">
+          <div class="organisation">
+              <h3>NeonWave Events</h3>
+              <p>A Cape Town based events company specializing in nightlife party culture known for combining music and neon lightshows. NeonWave Events created Neon Lights Stellenbosch to bring a vibrant festival atmosphere to the local Stellenbosch area.</p>
+          </div>
+          <div class="organisation">
+              <h3>Pulse Productions</h3>
+              <p>Pulse production is an organisation focused on stage design, sound engineering and live entertainment. They partnered on this event with NeonWave Events to deliver cutting-edge audio-visual experiences and unforgettable performances.</p>
+          </div>
+          <div class="organisation">
+              <h3>Stellenbosch Night Collective</h3>
+              <p>A community driven group that promotes nightlife culture and local talent. Their goal is to create a platform where local and international artists can connect with local audiences.</p>
+          </div>
+        </div>
+    </section>
+    <footer>
+        <p>2026 Neon Lights Stellenbosch|Follow us on social media.</p>
+        <div class="socials">
+            <a href="https://www.tiktok.com/@neon.nights50?_r=1&_t=ZS-95fm7dwgFhy" target="_blank">TikTok</a>
+            <a href="https://www.instagram.com/neon_nights_stellenbosch?igsh=MTM4ZGIxYXBwN3Y2aQ%3D%3D&utm_source=qr" target="_blank">instagram</a>
+
+        </div>
+    </footer>
+</body>
+</html>
